@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>A Little Reminder — For Gudli</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <canvas id="petal-canvas" aria-hidden="true"></canvas>
+
+  <div class="site-shell">
+    <header class="top-nav">
+      <a href="index.html" class="brand">
+        <span class="brand-dot" aria-hidden="true"></span>
+        For Gudli
+      </a>
+      <nav class="nav-links" aria-label="Page navigation">
+        <a href="index.html">Home</a>
+        <a href="note.html">My Note</a>
+        <a href="appreciation.html">Appreciation</a>
+        <a href="reminder.html" class="active">A Reminder</a>
+      </nav>
+    </header>
+
+    <main>
+      <section class="quote-banner fade-in">
+        <span class="eyebrow">A Little Reminder</span>
+        <blockquote class="quote-text">
+          &ldquo;A true friend is someone who hears the song in your heart and sings it back to you when you forget the words.&rdquo;
+        </blockquote>
+      </section>
+
+      <section class="finale-grid fade-in">
+        <figure class="art-frame">
+          <img
+            src="images/ghibli-icecream.jpg"
+            alt="Unique Studio Ghibli style illustration of Gudli happily eating a strawberry and vanilla ice cream cone on a sunlit park bench"
+          />
+          <figcaption class="art-caption">
+            <span>Sweetest Finale &bull; Ice Cream at Sunset</span>
+            <span>Page 4 of 4</span>
+          </figcaption>
+        </figure>
+
+        <div class="finale-copy">
+          <span class="eyebrow">A Final Thank You Note</span>
+          <h2>Thank you for everything, Gudli!</h2>
+          <p>
+            Thank you so much for being such a genuine, supportive friend. No matter how busy life gets, I hope you always have reasons to smile just like this&mdash;with warm golden light, a gentle breeze, and an ice cream in hand.
+          </p>
+          <p style="font-style: italic; color: var(--sage-deep); background: var(--sage-soft); padding: 0.9rem 1.15rem; border-radius: 12px; margin-bottom: 1.6rem;">
+            P.S. I don&rsquo;t know how you look, so I just made these Ghibli illustrations with my imagination!
+          </p>
+          <div class="page-actions">
+            <button type="button" id="sprinkle-btn" class="btn-primary">
+              Sprinkle Golden Petals ✨
+            </button>
+            <a href="index.html" class="btn-secondary">
+              Back to Start
+            </a>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <p class="footer-signoff">Grateful for you, always.</p>
+      <p class="footer-subtext">Made with appreciation &mdash; ARYAN ASHIMA SWAIN</p>
+    </footer>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
